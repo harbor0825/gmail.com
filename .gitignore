@@ -1,0 +1,33 @@
+# Windows OS 垃圾檔
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS 系統檔
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 編輯器與 IDE 暫存檔
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Obsidian 專屬忽略項目
+# 忽略工作區狀態，避免頻繁 commit 衝突
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+# 忽略快取
+.obsidian/cache/
+# 忽略社群外掛的熱重載或暫存
+.obsidian/plugins/*/*.log
+
+# AI Agent 暫存與對話紀錄 (若有)
+.gemini/
+.agents/
